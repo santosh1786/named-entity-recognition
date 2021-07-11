@@ -1,0 +1,1 @@
+- 2021-07-11: Refactor utility functions
